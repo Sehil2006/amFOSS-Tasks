@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="Image/Bull_bearlogo.png">
+    <title>Synthese | Crypto Market Tracker</title>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="logo">
+            <img class="imglogo" src="Image/Bull_bearlogo.png">
+            <h1 class="brand-logo" id="logotxt">Synthese</h1>
+        </div>
+        <div class="searchbar">
+            <img src="Image/search.svg" class="searchicon" alt="">
+            <input type="search" name="search-box" id="search-place" class="search" placeholder="Search coin or symbol">
+            <button class="Toggle" id="Toggle">
+                <img id="themetoggle" src="Image/dark.svg" alt="">
+            </button>
+        </div>
+    </div>
+
+    <section class="main">
+        <div class="chart-header">
+            <div class="chart-info">
+                <img id="chartCoinIcon" src="" alt="" class="chart-coin-icon">
+                <h2 id="chartTitle">Select a coin to view price history</h2>
+                <span id="chartPrice" class="chart-price"></span>
+            </div>
+            <div class="timebuttons">
+                <button class="timebtn active" data-days="1">24H</button>
+                <button class="timebtn" data-days="7">1W</button>
+                <button class="timebtn" data-days="30">1M</button>
+                <button class="timebtn" data-days="365">1Y</button>
+            </div>
+        </div>
+        <div class="chart-container">
+            <canvas id="cryptoChart" width="600" height="200"></canvas>
+        </div>
+    </section>
+    <div class="section2">
+        <h2 id="gridTitle">Market Overview</h2>
+        <div class="wishlist">
+            <button id="crpto">All Crypto</button>
+            <button id="wishlist">Wish list</button>
+        </div>
+        <div id="loadingStatus" class="loading-status">Updating prices...</div>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="cardheader">
+                <img src="">
+                <div>
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="txtprice">
+                <h1>Price</h1>
+            </div>
+            <div class="price">
+                <h1></h1>
+                <div class='updown'>
+                    <h1></h1>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+
+</html>

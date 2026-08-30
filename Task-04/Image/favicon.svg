@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+    <!-- Bull Contour (Green) -->
+    <path d="M 120 220 C 100 220 90 200 105 190 C 120 180 145 190 150 185 C 180 160 220 130 260 130 C 290 130 310 140 315 155 C 320 140 335 135 345 145 C 335 155 325 170 320 185 C 328 190 330 200 320 210 C 310 220 295 220 290 200 C 285 225 260 235 250 280 C 240 310 260 310 265 320 L 235 320 C 220 280 220 250 200 240 L 175 285 L 180 320 L 150 320 L 165 280 L 140 260 L 115 320 L 85 320 L 100 270 L 115 240 C 110 240 100 230 120 220 Z" 
+          stroke="#10b981" stroke-width="8" />
+
+    <!-- Tail Leaf Detail -->
+    <path d="M 130 188 C 140 182 150 185 150 185 C 150 185 142 195 130 188 Z" fill="#10b981" />
+
+    <!-- Bear Contour (Red) -->
+    <path d="M 350 160 C 370 170 395 175 400 190 C 405 200 420 220 425 225 C 415 235 410 240 380 235 C 350 230 330 240 310 255 L 325 280 L 375 320 L 345 320 L 320 290 L 290 320 L 282 320 C 300 290 310 270 350 210 C 345 200 340 190 350 160 Z" 
+          stroke="#e11d48" stroke-width="8" />
+
+    <!-- Trend Arrow Line (Green) -->
+    <path d="M 230 290 L 380 140" stroke="#10b981" stroke-width="9" />
+    <polygon points="380,140 395,130 388,155" fill="#10b981" />
+
+    <!-- Candlestick Charts (Red & Green) -->
+    <!-- Red Candle 1 -->
+    <line x1="200" y1="250" x2="200" y2="285" stroke="#e11d48" stroke-width="3" />
+    <rect x="194" y="260" width="12" height="20" fill="#e11d48" rx="1" />
+
+    <!-- Red Candle 2 (Long) -->
+    <line x1="220" y1="230" x2="220" y2="305" stroke="#e11d48" stroke-width="3" />
+    <rect x="213" y="245" width="14" height="42" fill="#e11d48" rx="1" />
+
+    <!-- Green Candle 1 -->
+    <line x1="242" y1="210" x2="242" y2="280" stroke="#10b981" stroke-width="3" />
+    <rect x="236" y="222" width="12" height="40" fill="#10b981" rx="1" />
+
+    <!-- Green Candle 2 (Highest) -->
+    <line x1="265" y1="175" x2="265" y2="250" stroke="#10b981" stroke-width="3" />
+    <rect x="258" y="190" width="14" height="45" fill="#10b981" rx="1" />
+
+    <!-- Green Candle 3 -->
+    <line x1="286" y1="195" x2="286" y2="240" stroke="#10b981" stroke-width="3" />
+    <rect x="281" y="205" width="10" height="25" fill="#10b981" rx="1" />
+
+  </g>
+</svg>
