@@ -1,0 +1,288 @@
+"sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents$ rustc
+Usage: rustc [OPTIONS] INPUT
+
+Options:
+    -h, --help          Display this message
+        --cfg <SPEC>    Configure the compilation environment.
+                        SPEC supports the syntax `<NAME>[="<VALUE>"]`.
+        --check-cfg <SPEC>
+                        Provide list of expected cfgs for checking
+    -L [<KIND>=]<PATH>  Add a directory to the library search path. The
+                        optional KIND can be one of
+                        <dependency|crate|native|framework|all> (default:
+                        all).
+    -l [<KIND>[:<MODIFIERS>]=]<NAME>[:<RENAME>]
+                        Link the generated crate(s) to the specified native
+                        library NAME. The optional KIND can be one of
+                        <static|framework|dylib> (default: dylib).
+                        Optional comma separated MODIFIERS
+                        <bundle|verbatim|whole-archive|as-needed>
+                        may be specified each with a prefix of either '+' to
+                        enable or '-' to disable.
+        --crate-type <bin|lib|rlib|dylib|cdylib|staticlib|proc-macro>
+                        Comma separated list of types of crates
+                        for the compiler to emit
+        --crate-name <NAME>
+                        Specify the name of the crate being built
+        --edition <2015|2018|2021|2024|future>
+                        Specify which edition of the compiler to use when
+                        compiling code. The default is 2015 and the latest
+                        stable edition is 2024.
+        --emit <TYPE>[=<FILE>]
+                        Comma separated list of types of output for the
+                        compiler to emit.
+                        Each TYPE has the default FILE name:
+                        * asm - CRATE_NAME.s
+                        * llvm-bc - CRATE_NAME.bc
+                        * dep-info - CRATE_NAME.d
+                        * link - (platform and crate-type dependent)
+                        * llvm-ir - CRATE_NAME.ll
+                        * metadata - libCRATE_NAME.rmeta
+                        * mir - CRATE_NAME.mir
+                        * obj - CRATE_NAME.o
+                        * thin-link-bitcode - CRATE_NAME.indexing.o
+        --print <INFO>[=<FILE>]
+                        Compiler information to print on stdout (or to a file)
+                        INFO may be one of
+                        <all-target-specs-json|backend-has-mnemonic|backend-has-zstd|calling-conventions|cfg|check-cfg|code-models|crate-name|crate-root-lint-levels|deployment-target|file-names|host-tuple|link-args|native-static-libs|relocation-models|split-debuginfo|stack-protector-strategies|supported-crate-types|sysroot|target-cpus|target-features|target-libdir|target-list|target-spec-json|target-spec-json-schema|tls-models>.
+    -g                  Equivalent to -C debuginfo=2
+    -O                  Equivalent to -C opt-level=3
+    -o <FILENAME>       Write output to FILENAME
+        --out-dir <DIR> Write output to compiler-chosen filename in DIR
+        --explain <OPT> Provide a detailed explanation of an error message
+        --test          Build a test harness
+        --target <TARGET>
+                        Target tuple for which the code is compiled
+    -A, --allow <LINT>  Set lint allowed
+    -W, --warn <LINT>   Set lint warnings
+        --force-warn <LINT>
+                        Set lint force-warn
+    -D, --deny <LINT>   Set lint denied
+    -F, --forbid <LINT> Set lint forbidden
+        --cap-lints <LEVEL>
+                        Set the most restrictive lint level. More restrictive
+                        lints are capped at this level
+    -C, --codegen <OPT>[=<VALUE>]
+                        Set a codegen option
+    -V, --version       Print version info and exit
+    -v, --verbose       Use verbose output
+
+Additional help:
+    -C help             Print codegen options
+    -W help             Print 'lint' options and default settings
+    --help -v           Print the full set of options rustc accepts
+
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents$ cd
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~$ cd Documents
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents$ ls
+ C                   Terminal-Voyage-User-Edition            Workshop   nand2tetris   python
+ HardwareSimulator   The_Grand_Line_Restoration_Initiative   amFOSS     note.txt      'web development'
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents$ cd The_Grand_Line_Restoration_Initiative
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative$ cd src
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/src$ ls
+main.rs
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/src$ rustc main.rs
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/src$ ls
+main  main.rs
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/src$ ./main
+Grand Line Restoration workspace. Use the archive folders under ./archives to run individual projects.
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/src$ cd..
+cd..: command not found
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/src$ cd ..
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative$ ls
+Cargo.toml  Cargo.toml.bak  LICENSE  README.md  archives  docs  legacy-stations.yml  src  tools
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative$ cd archives
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives$ ls
+alabasta  east-blue  index.md  reverse-mountain  whiskey-peak
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives$ alabasta
+alabasta: command not found
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives$ cd alabasta
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/alabasta$ ls 
+Cargo.toml  README.md  config  deployment  docs  logs  scripts  src  tests
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/alabasta$ nano read.md
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/alabasta$ nano README.md
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/alabasta$ cd ..
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives$ ls
+alabasta  east-blue  index.md  reverse-mountain  whiskey-peak
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives$ cd ..
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative$ ls
+Cargo.toml  Cargo.toml.bak  LICENSE  README.md  archives  docs  legacy-stations.yml  src  tools
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative$ cd archives
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives$ ls
+alabasta  east-blue  index.md  reverse-mountain  whiskey-peak
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives$ nano index.md
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives$ nano index.md
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives$ cd east-blue
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ ls
+Cargo.toml  README.md  config  docs  logs  navnet-core  src
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ nano READ *
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ nano README.md
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ ls src
+main.rs
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ cd src
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/src$ ls
+main.rs
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/src$ rustc main.rs
+error[E0432]: unresolved import `anyhow`
+ --> main.rs:1:5
+  |
+1 | use anyhow::Result;
+  |     ^^^^^^ use of unresolved module or unlinked crate `anyhow`
+  |
+help: you might be missing a crate named `anyhow`, add it to your project and import it in your code
+  |
+1 + extern crate anyhow;
+  |
+
+error[E0433]: cannot find module or crate `navnet_core` in the crate root
+ --> main.rs:3:5
+  |
+3 | use navnet_core::registry::{StationMetadata, StationRegistry};
+  |     ^^^^^^^^^^^ use of unresolved module or unlinked crate `navnet_core`
+  |
+help: you might be missing a crate named `navnet_core`, add it to your project and import it in your code
+  |
+1 + extern crate navnet_core;
+  |
+
+error[E0432]: unresolved import `log`
+ --> main.rs:2:5
+  |
+2 | use log::info;
+  |     ^^^ use of unresolved module or unlinked crate `log`
+  |
+help: you might be missing a crate named `log`, add it to your project and import it in your code
+  |
+1 + extern crate log;
+  |
+
+error[E0433]: cannot find module or crate `env_logger` in this scope
+ --> main.rs:6:5
+  |
+6 |     env_logger::init();
+  |     ^^^^^^^^^^ use of unresolved module or unlinked crate `env_logger`
+  |
+  = help: you might be missing a crate named `env_logger`
+
+error: aborting due to 4 previous errors
+
+Some errors have detailed explanations: E0432, E0433.
+For more information about an error, try `rustc --explain E0432`.
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/src$ cd ..
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ ls
+Cargo.toml  README.md  config  docs  logs  navnet-core  src
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ cd
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~$ cd Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ ls
+Cargo.toml  README.md  config  docs  logs  navnet-core  src
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ cd docs
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/docs$ ls
+README.md
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/docs$ nano README.md
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/docs$ cd ..
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ ls
+Cargo.toml  README.md  config  docs  logs  navnet-core  src
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue$ cd navnet-core
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/navnet-core$ ls
+CHANGELOG.md  Cargo.toml  README.md  architecture.md  src  tests
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/navnet-core$ nano README.md
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/navnet-core$ card test
+Command 'card' not found, but can be installed with:
+sudo apt install a2ps
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/navnet-core$ cargo test
+    Updating crates.io index
+     Locking 63 packages to latest compatible versions
+      Adding env_logger v0.10.2 (available: v0.11.11)
+      Adding thiserror v1.0.69 (available: v2.0.19)
+      Adding toml v0.7.8 (available: v1.1.3+spec-1.1.0)
+  Downloaded equivalent v1.0.2
+  Downloaded is-terminal v0.4.17
+  Downloaded thiserror-impl v1.0.69
+  Downloaded itoa v1.0.18
+  Downloaded termcolor v1.4.1
+  Downloaded quote v1.0.47
+  Downloaded thiserror v1.0.69
+  Downloaded zmij v1.0.23
+  Downloaded env_logger v0.10.2
+  Downloaded humantime v2.4.0
+  Downloaded once_cell v1.21.4
+  Downloaded unicode-ident v1.0.24
+  Downloaded log v0.4.33
+  Downloaded anyhow v1.0.104
+  Downloaded ryu v1.0.23
+  Downloaded serde_core v1.0.229
+  Downloaded serde_derive v1.0.229
+  Downloaded unsafe-libyaml v0.2.11
+  Downloaded proc-macro2 v1.0.107
+  Downloaded serde_yaml v0.9.34+deprecated
+  Downloaded memchr v2.8.3
+  Downloaded serde v1.0.229
+  Downloaded indexmap v2.14.0
+  Downloaded aho-corasick v1.1.4
+  Downloaded hashbrown v0.17.1
+  Downloaded serde_json v1.0.151
+  Downloaded regex v1.13.1
+  Downloaded syn v2.0.119
+  Downloaded syn v3.0.3
+  Downloaded regex-syntax v0.8.11
+  Downloaded regex-automata v0.4.16
+  Downloaded libc v0.2.189
+  Downloaded 32 crates (4.0MiB) in 45.49s
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.24
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling memchr v2.8.3
+   Compiling libc v0.2.189
+   Compiling serde v1.0.229
+   Compiling zmij v1.0.23
+   Compiling regex-syntax v0.8.11
+   Compiling hashbrown v0.17.1
+   Compiling anyhow v1.0.104
+   Compiling thiserror v1.0.69
+   Compiling equivalent v1.0.2
+   Compiling serde_json v1.0.151
+   Compiling itoa v1.0.18
+   Compiling aho-corasick v1.1.4
+   Compiling indexmap v2.14.0
+   Compiling ryu v1.0.23
+   Compiling unsafe-libyaml v0.2.11
+   Compiling syn v3.0.3
+   Compiling syn v2.0.119
+   Compiling is-terminal v0.4.17
+   Compiling humantime v2.4.0
+   Compiling regex-automata v0.4.16
+   Compiling termcolor v1.4.1
+   Compiling log v0.4.33
+   Compiling once_cell v1.21.4
+   Compiling thiserror-impl v1.0.69
+   Compiling serde_derive v1.0.229
+   Compiling regex v1.13.1
+   Compiling env_logger v0.10.2
+   Compiling serde_yaml v0.9.34+deprecated
+   Compiling navnet-core v0.9.4 (/home/sehil/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/navnet-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 01s
+     Running unittests src/lib.rs (/home/sehil/Documents/The_Grand_Line_Restoration_Initiative/target/debug/deps/navnet_core-3eb1592920757f44)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/integration.rs (/home/sehil/Documents/The_Grand_Line_Restoration_Initiative/target/debug/deps/integration-e57b95386bee7c3c)
+
+running 2 tests
+test compatibility_layer_rejects_legacy_for_v2_target ... ok
+test registry_loads_and_retrieves_entries ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests navnet_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/navnet-core$ ls
+CHANGELOG.md  Cargo.toml  README.md  architecture.md  src  tests
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/east-blue/navnet-core$ nano README.md"
+

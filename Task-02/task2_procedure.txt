@@ -1,0 +1,3 @@
+first of all i readMD of first main folder then i open "src" folder so i realize that it is rust file then i install Rust from google and i ran main.rs and it prints that "Grand Line Restoration workspace. Use the archive folders under ./archives to run individual projects." 
+so i go to the archive and open index.md after i read that , i opened the "east-blue" folder then i opened Readme.md then i opened the "src" folder and opened Readme.md then i opened "navnet-core" folder then i read the ReadME.md then i enter in teriminal that "cargo test". if you want to my teriminal procedure you can look into txt file named "navenet-core_teriminal_poseture.txt".
+

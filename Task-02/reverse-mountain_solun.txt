@@ -1,0 +1,31 @@
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/reverse-mountain/config$ mkdir assets
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/reverse-mountain/config$ cd ..
+sehil@sehil-Vivobook-Go-E1504FA-E1504FA:~/Documents/The_Grand_Line_Restoration_Initiative/archives/reverse-mountain$ cargo test
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running unittests src/lib.rs (/home/sehil/Documents/The_Grand_Line_Restoration_Initiative/target/debug/deps/reverse_mountain-6b6bbce840687715)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/home/sehil/Documents/The_Grand_Line_Restoration_Initiative/target/debug/deps/reverse_mountain-284f86fc33c3f116)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/integration.rs (/home/sehil/Documents/The_Grand_Line_Restoration_Initiative/target/debug/deps/integration-868736725a226d2a)
+
+running 3 tests
+test load_default_config ... ok
+test asset_directory_is_expected_in_config_tree ... ok
+test runtime_initializes_with_missing_asset_dir ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests reverse_mountain
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

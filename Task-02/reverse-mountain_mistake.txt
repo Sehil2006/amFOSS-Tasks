@@ -1,0 +1,3 @@
+first i create create folder asset inside config 
+but it has same error
+then i searched in docs of reverse mountain then in readmd that it is "assets_directory" so i then delete asset and create a "assets" named folder

@@ -25,18 +25,18 @@ It was pretty tough all the tasks over the past month main reason was tight scec
 
 | Task-No | Task-Description | Task-Status |
 | :--- | :--- | :---: |
-| Task - 00 | [Linux Installation](TASK-00) | ✅ |
-| Task - 01 | [Prologue – The Logbook of the Grand Line](TASK-01) | ✅ |
-| Task - 02 | [The Grand Line Restoration Initiative](TASK-02) | ✅ |
-| Task - 03 | [Leetcode Challenge](TASK-03) | ✅ |
-| Task - 04 | [The Bull & The Bear](TASK-04) | ✅ |
-| Task - 05 | [Grand Line Guardian](TASK-05) | ❌ |
-| Task - 06 | [Pirate King's Scheduler](TASK-06) | ❌ |
-| Task - 07 | [Dank Memer Discord Bot](TASK-07) | ✅|
-| Task - 08 | [Operation Pixel Merge](TASK-08) |❌ |
-| Task - 09 | [Matrix Multiplication Showdown](TASK-09) | ❌ |
-| Task - 10 | [Image Grid App](TASK-10) | ❌ |
-| Task - 11 | [Surprise Us](TASK-11) | ✅ |
+| Task - 00 | [Linux Installation](Task-00) | ✅ |
+| Task - 01 | [Prologue – The Logbook of the Grand Line](Task-01) | ✅ |
+| Task - 02 | [The Grand Line Restoration Initiative](Task-02) | ✅ |
+| Task - 03 | [Leetcode Challenge](Task-03) | ✅ |
+| Task - 04 | [The Bull & The Bear](Task-04) | ✅ |
+| Task - 05 | [Grand Line Guardian] | ❌ |
+| Task - 06 | [Pirate King's Scheduler] | ❌ |
+| Task - 07 | [Dank Memer Discord Bot](Task-07) | ✅|
+| Task - 08 | [Operation Pixel Merge] |❌ |
+| Task - 09 | [Matrix Multiplication Showdown] | ❌ |
+| Task - 10 | [Image Grid App] | ❌ |
+| Task - 11 | [Surprise Us](Task-11) | ✅ |
 
 ✅ - Task Completed  
 💻 - Work In Progress or Partially Done  
